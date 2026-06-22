@@ -1,0 +1,17 @@
+{
+  "node": {
+    "40f3f5e434efd93f0cea4eda2eab305669d67764bb": {
+      "workers": {
+        "app/page": {
+          "moduleId": "[project]/.next-internal/server/app/page/actions.js { ACTIONS_MODULE0 => \"[project]/app/actions/contact.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "submitContact",
+          "filename": "app/actions/contact.ts"
+        }
+      },
+      "exportedName": "submitContact",
+      "filename": "app/actions/contact.ts"
+    }
+  },
+  "edge": {}
+}
